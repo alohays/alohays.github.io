@@ -185,6 +185,22 @@ Hanyang University · Seoul, South Korea · Mar. 2014 - Feb. 2019
 
 ---
 
+## Teaching
+
+**DGIST, School of Undergraduate Studies, Daegu, South Korea**
+
+**Physical AI for Everyone** | _Fall 2026_
+
+- Undergraduate seminar (SCCC, HSS118), 1 credit. [[course page](https://alohays.github.io/teaching/dgist-hss118-2026f/)]
+
+**Seoul School of Integrated Sciences & Technologies (aSSIST), Seoul, South Korea**
+
+**Physical AI: Intelligence in the Real World** | _Fall 2026_
+
+- Intensive course (15 hours), Master's Program in AI Strategic Management.
+
+---
+
 ## Other Activities
 
 ### Invited Talks & Panels
