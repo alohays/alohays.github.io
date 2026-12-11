@@ -108,6 +108,8 @@ Hanyang University · Seoul, South Korea · Mar. 2014 - Feb. 2019
 
 ### 2026
 
+- Jaeyoon Jung, Suhwan Choi, **Yunsung Lee**<sup>†</sup>, Youngjae Yu<sup>†</sup>, "PonderPounce-WM: When Does Predicting the Future Help Context-Dependent Robot Control?," The NeurIPS 2026 Workshop on Physical World AI: Geometry, Characteristics, and Multimodal Sensing (**PhysWorldAI @ NeurIPS'26**), 2026 (Accepted). [[arXiv]](https://arxiv.org/abs/2611.26996) [[Project page]](https://worv-ai.github.io/ponderpounce-wm/) [[Workshop]](https://physworld-org.github.io/physworld.github.io/)
+
 - Suhwan Choi<sup>\*</sup>, Jaeyoon Jung<sup>\*</sup>, Sungkyung Kim, **Yunsung Lee**<sup>†</sup>, Youngjae Yu<sup>†</sup>, "PonderPounce: A Pretrained MLLM as an Episode Context Engine for Robot Control," 8th Robot Learning Workshop: Is Physical AI Going Zero-Shot? (**WRL @ NeurIPS'26**), 2026 (Accepted). [[arXiv]](https://arxiv.org/abs/2608.24115) [[Project page]](https://worv-ai.github.io/ponderpounce/) [[Workshop]](https://www.robot-learning.ml/2026/) [[Leaderboard]](https://robomme.github.io/leaderboard.html)
 
 - Haebin Seong<sup>\*</sup>, Sungmin Kim<sup>\*</sup>, Yongjun Cho<sup>\*</sup>, ..., Youngjae Yu<sup>†</sup>, **Yunsung Lee**<sup>†</sup>, "CostNav: A Navigation Benchmark for Real-World Economic-Cost Evaluation of Physical AI Agents," Conference on Robot Learning (**CoRL'26**), 2026. [[arXiv]](https://arxiv.org/abs/2511.20216) [[Project page]](https://worv-ai.github.io/costnav/)
