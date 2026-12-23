@@ -108,6 +108,13 @@ Hanyang University · Seoul, South Korea · Mar. 2014 - Feb. 2019
 
 ### 2026
 
+- Jin Hyeon Kim<sup>\*</sup>, Seonghu Jeon<sup>\*</sup>, Hyunkoo Lee<sup>\*</sup>, ..., Sunghwan Hong<sup>†</sup>, Youngjae Yu<sup>†</sup>, Seungryong Kim<sup>†</sup>, **Yunsung Lee**<sup>†</sup>, "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks," arXiv preprint, 2026. [[arXiv]](https://arxiv.org/abs/2612.27404) [[Project page]](https://worv-ai.github.io/COOK-E/) [[Code]](https://github.com/worv-ai/COOK-E) [[Leaderboard]](https://worv-ai.github.io/COOK-E/leaderboard.html)
+
+    ??? note "Show all 23 authors"
+        Jin Hyeon Kim<sup>\*</sup>, Seonghu Jeon<sup>\*</sup>, Hyunkoo Lee<sup>\*</sup>, Tongmin Kim<sup>\*</sup>, Junsu Kim<sup>\*</sup>, MinSeo Kim<sup>\*</sup>, Jiwon Kang<sup>\*</sup>, Junhyeok Choi<sup>\*</sup>, Suhwan Choi<sup>\*</sup>, Jaeyoon Jung<sup>\*</sup>, Woojin Cheong<sup>\*</sup>, Jaeeun Lee<sup>\*</sup>, Kyochul Jang, Jisang Han, Hyeongmin Lee, Yuke Zhu, Danfei Xu, Jiajun Wu, Marc Pollefeys, Sunghwan Hong<sup>†</sup>, Youngjae Yu<sup>†</sup>, Seungryong Kim<sup>†</sup>, **Yunsung Lee**<sup>†</sup>
+
+- Hyeongmin Lee<sup>\*†</sup>, Seonghu Jeon<sup>\*</sup>, Sunghwan Hong, Jaeyoon Jung, Suhwan Choi, Jin Hyeon Kim, Seungryong Kim<sup>†</sup>, **Yunsung Lee**<sup>†</sup>, "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners," arXiv preprint, 2026. [[arXiv]](https://arxiv.org/abs/2612.17541) [[Project page]](https://worv-ai.github.io/collaparte/) [[Code]](https://github.com/worv-ai/collaparte)
+
 - Jaeyoon Jung, Suhwan Choi, **Yunsung Lee**<sup>†</sup>, Youngjae Yu<sup>†</sup>, "PonderPounce-WM: When Does Predicting the Future Help Context-Dependent Robot Control?," The NeurIPS 2026 Workshop on Physical World AI: Geometry, Characteristics, and Multimodal Sensing (**PhysWorldAI @ NeurIPS'26**), 2026 (Accepted). [[arXiv]](https://arxiv.org/abs/2611.26996) [[Project page]](https://worv-ai.github.io/ponderpounce-wm/) [[Workshop]](https://physworld-org.github.io/physworld.github.io/)
 
 - Suhwan Choi<sup>\*</sup>, Jaeyoon Jung<sup>\*</sup>, Sungkyung Kim, **Yunsung Lee**<sup>†</sup>, Youngjae Yu<sup>†</sup>, "PonderPounce: A Pretrained MLLM as an Episode Context Engine for Robot Control," 8th Robot Learning Workshop: Is Physical AI Going Zero-Shot? (**WRL @ NeurIPS'26**), 2026 (Accepted). [[arXiv]](https://arxiv.org/abs/2608.24115) [[Project page]](https://worv-ai.github.io/ponderpounce/) [[Workshop]](https://www.robot-learning.ml/2026/) [[Leaderboard]](https://robomme.github.io/leaderboard.html)
@@ -172,6 +179,10 @@ Hanyang University · Seoul, South Korea · Mar. 2014 - Feb. 2019
 ---
 
 ## Honors & Awards
+
+### Government Awards
+
+- Ministerial Commendation, Deputy Prime Minister and Minister of Science and ICT, South Korea — Recognized for contributions to technological innovation and ecosystem growth in Physical AI, 2026
 
 ### Service Awards
 
