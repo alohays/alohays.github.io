@@ -55,8 +55,8 @@ hide:
   <div class="yl-pub"><span class="yl-pub-year">2026</span><span class="yl-pub-title"><a href="https://worv-ai.github.io/collaparte/">Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners</a></span><span class="yl-pub-venue">arXiv preprint</span></div>
   <div class="yl-pub"><span class="yl-pub-year">2026</span><span class="yl-pub-title"><a href="https://worv-ai.github.io/ponderpounce-wm/">PonderPounce-WM: When Does Predicting the Future Help Context-Dependent Robot Control?</a></span><span class="yl-pub-venue">PhysWorldAI @ NeurIPS'26</span></div>
   <div class="yl-pub"><span class="yl-pub-year">2026</span><span class="yl-pub-title"><a href="https://worv-ai.github.io/ponderpounce/">PonderPounce: A Pretrained MLLM as an Episode Context Engine for Robot Control</a></span><span class="yl-pub-venue">WRL @ NeurIPS'26</span></div>
-  <div class="yl-pub"><span class="yl-pub-year">2026</span><span class="yl-pub-title">CostNav: A Navigation Benchmark for Real-World Economic-Cost Evaluation of Physical AI Agents</span><span class="yl-pub-venue">CoRL'26</span></div>
-  <div class="yl-pub"><span class="yl-pub-year">2026</span><span class="yl-pub-title">Not All Prediction Targets Keep Training-Free Diffusion Guidance on the Manifold</span><span class="yl-pub-venue">ECCV'26</span></div>
+  <div class="yl-pub"><span class="yl-pub-year">2026</span><span class="yl-pub-title"><a href="https://worv-ai.github.io/costnav/">CostNav: A Navigation Benchmark for Real-World Economic-Cost Evaluation of Physical AI Agents</a></span><span class="yl-pub-venue">CoRL'26</span></div>
+  <div class="yl-pub"><span class="yl-pub-year">2026</span><span class="yl-pub-title"><a href="https://manluml.github.io/on-manifold-tfg/">Not All Prediction Targets Keep Training-Free Diffusion Guidance on the Manifold</a></span><span class="yl-pub-venue">ECCV'26</span></div>
 </div>
 
 <div class="yl-callout">

@@ -124,7 +124,7 @@ Hanyang University · Seoul, South Korea · Mar. 2014 - Feb. 2019
     ??? note "Show all 23 authors"
         Haebin Seong<sup>\*</sup>, Sungmin Kim<sup>\*</sup>, Yongjun Cho<sup>\*</sup>, Myunchul Joe, Geunwoo Kim, Yubeen Park, Sunhoo Kim, Samwoo Seong, Yoonshik Kim, Suhwan Choi, Jaeyoon Jung, Jiyong Youn, Jinmyung Kwak, Sunghee Ahn, Jaemin Lee, Younggil Do, Seungyeop Yi, Woojin Cheong, Minhyeok Oh, Minchan Kim, Seongjae Kang, Youngjae Yu<sup>†</sup>, **Yunsung Lee**<sup>†</sup>
 
-- **Yunsung Lee**, Hyeongmin Lee, "Not All Prediction Targets Keep Training-Free Diffusion Guidance on the Manifold," European Conference on Computer Vision (**ECCV'26**), 2026. [[arXiv]](https://arxiv.org/abs/2607.00647) [[Code]](https://github.com/ManLuML/on-manifold-tfg)
+- **Yunsung Lee**, Hyeongmin Lee, "Not All Prediction Targets Keep Training-Free Diffusion Guidance on the Manifold," European Conference on Computer Vision (**ECCV'26**), 2026. [[arXiv]](https://arxiv.org/abs/2607.00647) [[Project page]](https://manluml.github.io/on-manifold-tfg/) [[Code]](https://github.com/ManLuML/on-manifold-tfg)
 
 - Suhwan Choi<sup>\*</sup>, Jaeyoon Jung<sup>\*</sup>, Haebin Seong<sup>\*</sup>, Minchan Kim, Minyeong Kim, Yongjun Cho, Yoonshik Kim, Yubeen Park, Youngjae Yu<sup>†</sup>, **Yunsung Lee**<sup>†</sup>, "D2E: Scaling Vision-Action Pretraining on Desktop Data for Transfer to Embodied AI," The International Conference on Learning Representations (**ICLR'26**), 2026. [[arXiv]](https://arxiv.org/abs/2510.05684) [[Project page]](https://worv-ai.github.io/d2e/)
 
